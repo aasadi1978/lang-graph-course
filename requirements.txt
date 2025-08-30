@@ -1,0 +1,28 @@
+pandas # Data manipulation and analysis
+numpy # Data manipulation and numerical operations
+pydantic # Data handling and validation
+sphinx # Documentation generation
+langchain # Core LangChain library
+langchain-community # For community-driven LangChain components
+pypdf # For PDF handling
+openai # For OpenAI API integration
+python-dotenv # For environment variable management
+bs4 # For web scraping
+arxiv # For web scraping and data extraction
+pymupdf # For PDF processing
+ipykernel # For Jupyter Notebook support. Also run: pip install ipykernel jupyter
+wikipedia # For Wikipedia data extraction
+langchain-text-splitters # For text splitting
+langchain-openai # For OpenAI integration in LangChain
+chromadb # For vector database support
+faiss-cpu # For efficient similarity search
+langchain-chroma # For ChromaDB integration in LangChain
+langchain-groq # For Groq integration in LangChain and Groq API
+langchain-core # For core LangChain functionality
+streamlit # For building web applications
+fastapi # For building APIs
+uvicorn # ASGI server for FastAPI
+langserve # For serving LangChain applications
+sse_starlette # For Server-Sent Events support in Starlette
+langchain-openai
+langgraph-cli[inmem]
